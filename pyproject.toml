@@ -1,0 +1,16 @@
+[project]
+name = "lg-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.0.7",
+    "langchain-google-community[gmail]>=3.0.1",
+    "langchain-google-genai>=3.0.3",
+    "langchain-groq>=1.0.1",
+    "langgraph>=1.0.3",
+    "langgraph-cli[inmem]>=0.4.7",
+    "langsmith>=0.4.43",
+    "python-dotenv>=1.2.1",
+]
